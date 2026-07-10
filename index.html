@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyecto de Investigación</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#d9d9d9;
+    font-family:"Times New Roman",serif;
+
+}
+
+.no-print{
+
+    width:100%;
+    text-align:center;
+    margin:25px 0;
+
+}
+
+button{
+
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:6px;
+
+}
+
+button:hover{
+
+    background:#084298;
+
+}
+
+.page{
+
+    width:210mm;
+    min-height:297mm;
+
+    background:white;
+
+    margin:auto;
+
+    padding-top:25mm;
+    padding-left:30mm;
+    padding-right:25mm;
+    padding-bottom:25mm;
+
+    position:relative;
+
+}
+
+.center{
+
+    text-align:center;
+
+}
+
+.universidad{
+
+    font-size:20pt;
+    font-weight:bold;
+    text-transform:uppercase;
+
+}
+
+.nombre{
+
+    font-size:18pt;
+    font-style:italic;
+    font-weight:bold;
+
+}
+
+.lema{
+
+    font-size:14pt;
+    font-style:italic;
+
+}
+
+.posgrado{
+
+    margin-top:18px;
+    font-size:18pt;
+    font-weight:bold;
+    text-transform:uppercase;
+
+}
+
+.seccion{
+
+    margin-top:12px;
+    font-size:15pt;
+
+}
+
+.tipo{
+
+    margin-top:18px;
+    font-size:15pt;
+
+}
+
+.logo{
+
+    width:165px;
+
+    display:block;
+
+    margin:25px auto;
+
+}
+
+.titulo{
+
+    margin-top:35px;
+
+    font-size:18pt;
+
+    font-weight:bold;
+
+    line-height:1.45;
+
+    text-align:center;
+
+}
+
+.datos{
+
+    margin-top:70px;
+
+    width:75%;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+    font-size:15pt;
+
+    line-height:2;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+td:first-child{
+
+    width:220px;
+
+}
+
+.footer{
+
+    position:absolute;
+
+    bottom:28mm;
+
+    left:0;
+
+    right:0;
+
+    text-align:center;
+
+    font-size:15pt;
+
+}
+
+@media print{
+
+body{
+
+background:white;
+
+}
+
+.no-print{
+
+display:none;
+
+}
+
+.page{
+
+margin:0;
+
+box-shadow:none;
+
+width:210mm;
+
+min-height:297mm;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="no-print">
+
+<button onclick="window.print()">
+
+🖨 Imprimir
+
+</button>
+
+</div>
+
+<div class="page">
+  <div class="center">
+
+    <div class="universidad">
+        UNIVERSIDAD NACIONAL DE EDUCACIÓN
+    </div>
+
+    <div class="nombre">
+        Enrique Guzmán y Valle
+    </div>
+
+    <div class="lema">
+        Alma Máter del Magisterio Nacional
+    </div>
+
+    <div class="posgrado">
+        ESCUELA DE POSGRADO
+    </div>
+
+    <div class="seccion">
+        <strong>Sección:</strong> Maestría
+    </div>
+
+    <div class="tipo">
+        <strong>Proyecto de tesis</strong>
+    </div>
+
+</div>
+
+<img src="escudo-une.png" class="logo" alt="Escudo UNE">
+
+<div class="titulo">
+
+    INTELIGENCIA EMOCIONAL Y AUTOAPRENDIZAJE EN
+    <br>
+    ESTUDIANTES DEL DÉCIMO CICLO DE DERECHO DE
+    <br>
+    LA UNIVERSIDAD CÉSAR VALLEJO,
+    <br>
+    SEDE LOS OLIVOS, 2025
+
+</div>
+
+
+<div class="datos">
+
+<table>
+
+<tr>
+<td>Alumno</td>
+<td>: JESÚS ÁNGEL CÁRDENAS SIMÓN</td>
+</tr>
+
+<tr>
+<td>Cód. Matrícula</td>
+<td>: ____________________</td>
+</tr>
+
+<tr>
+<td>Docente</td>
+<td>: ____________________</td>
+</tr>
+
+<tr>
+<td>Línea de investigación</td>
+<td>: ____________________</td>
+</tr>
+
+</table>
+
+</div>
+<div class="footer">
+
+    Lima - Perú
+
+    <br><br>
+
+    2025
+
+</div>
+
+</div>
+
+</body>
+</html>
